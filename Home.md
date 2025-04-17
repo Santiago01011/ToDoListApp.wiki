@@ -86,10 +86,7 @@ The `TaskJsonBuilder` class handles the creation and management of JSON files fo
 Used by `TaskHandler` to save tasks locally or prepare them for synchronization.
 
 
-# To-Do List Desktop Application: Optimized Sync Process
-
-## Overview
-This document outlines the optimized synchronization process between the local application and cloud database for the To-Do List desktop application. The process is designed to minimize resource usage while ensuring data consistency across platforms.
+# To-Do List Application: Optimized Sync Process
 
 ## Sync Process Flow
 
